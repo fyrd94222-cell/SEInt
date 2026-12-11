@@ -389,3 +389,76 @@ body.dark-theme .about {
   margin-bottom: 10px;
   cursor: pointer;
 }
+
+.feedback-section {
+  margin-block: 32px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 20px;
+  background: var(--white);
+}
+
+.feedback-section h2 {
+  margin-top: 0;
+  color: var(--green);
+}
+
+#feedback-form label {
+  display: block;
+  margin: 14px 0 6px;
+  font-weight: 700;
+}
+
+#feedback-form input:not([type="checkbox"]),
+#feedback-form select,
+#feedback-form textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  padding: 11px;
+  background: var(--white);
+  color: var(--text);
+  font: inherit;
+}
+
+#feedback-form textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+#feedback-form .feedback-confirmation {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-weight: 400;
+}
+
+#feedback-form .feedback-confirmation input {
+  margin-top: 5px;
+}
+
+#feedback-status {
+  min-height: 1.5em;
+  color: var(--green);
+}
+
+.saved-messages {
+  padding-left: 20px;
+}
+
+.saved-message {
+  margin-block: 10px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  padding: 12px;
+  overflow-wrap: anywhere;
+}
+
+.saved-message p {
+  margin: 4px 0;
+}
+
+body.dark-theme .feedback-section {
+  background: var(--white);
+  border-color: var(--border);
+}
