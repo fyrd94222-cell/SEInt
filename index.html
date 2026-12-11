@@ -6,18 +6,96 @@
   <meta name="description" content="Прості та доступні рецепти для студентського життя">
   <title>Що приготувати студенту?</title>
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    .feedback-section {
+      margin-block: 32px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+      background: var(--white);
+    }
+
+    .feedback-section h2 {
+      margin-top: 0;
+      color: var(--green);
+    }
+
+    #feedback-form label {
+      display: block;
+      margin: 14px 0 6px;
+      font-weight: 700;
+    }
+
+    #feedback-form input:not([type="checkbox"]),
+    #feedback-form select,
+    #feedback-form textarea {
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 11px;
+      background: var(--white);
+      color: var(--text);
+      font: inherit;
+    }
+
+    #feedback-form textarea {
+      min-height: 130px;
+      resize: vertical;
+    }
+
+    #feedback-form .feedback-confirmation {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-weight: 400;
+    }
+
+    #feedback-form .feedback-confirmation input {
+      margin-top: 5px;
+    }
+
+    #feedback-status {
+      min-height: 1.5em;
+      color: var(--green);
+    }
+
+    .saved-messages {
+      padding-left: 20px;
+    }
+
+    .saved-message {
+      margin-block: 10px;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 12px;
+      overflow-wrap: anywhere;
+    }
+
+    .saved-message p {
+      margin: 4px 0;
+    }
+
+    body.dark-theme .feedback-section {
+      background: var(--white);
+      border-color: var(--border);
+    }
+  </style>
 </head>
+
 <body>
   <header class="site-header" id="home">
     <div class="header-inner">
       <a class="logo" href="#home">Що приготувати студенту?</a>
+
       <nav class="navigation" aria-label="Основна навігація">
         <a href="#home">Головна</a>
         <a href="#recipes">Рецепти</a>
         <a href="#breakfasts">Сніданки</a>
         <a href="#lunches">Обіди й вечері</a>
         <a href="#about">Про сайт</a>
-        <button id="theme-toggle" class="button">Темна тема</button>
+        <a href="#contact">Зворотний зв’язок</a>
+        <button id="theme-toggle" class="button" type="button">Темна тема</button>
       </nav>
     </div>
   </header>
@@ -29,8 +107,9 @@
       <a class="button intro-button" href="#recipes">Переглянути рецепти</a>
     </section>
 
-    <section class="search-section" aria-label="Пошук рецептів">
-      <form class="search-form" id="search-form">
+	<section class="search-section" aria-label="Пошук рецептів">
+		<h2 class="visually-hidden">Пошук рецептів</h2>
+		<form class="search-form" id="search-form">
         <label class="visually-hidden" for="search-input">Назва страви</label>
         <input id="search-input" type="search" placeholder="Знайти рецепт...">
         <button class="button" type="submit">Шукати</button>
@@ -39,15 +118,18 @@
     </section>
 
     <section class="catalog" id="recipes">
+      <h2 class="visually-hidden">Каталог рецептів</h2>
+
       <section class="recipe-category" id="breakfasts">
         <h2>Сніданки</h2>
+
         <div class="recipe-grid">
           <article class="recipe-card">
             <img class="recipe-image" src="img/oatmealwbanana.jpg" alt="Вівсянка з бананом">
             <div class="recipe-content">
               <h3>Вівсянка з бананом</h3>
               <p class="recipe-info"><span>10 хв</span><span>Легко</span></p>
-              <button class="button toggle-steps">Детальніше</button>
+              <button class="button toggle-steps" type="button">Детальніше</button>
               <div class="recipe-details hidden">
                 <h4>Інгредієнти</h4>
                 <ul>
@@ -70,7 +152,7 @@
             <div class="recipe-content">
               <h3>Грінки з яйцем</h3>
               <p class="recipe-info"><span>15 хв</span><span>Легко</span></p>
-              <button class="button toggle-steps">Детальніше</button>
+              <button class="button toggle-steps" type="button">Детальніше</button>
               <div class="recipe-details hidden">
                 <h4>Інгредієнти</h4>
                 <ul>
@@ -92,13 +174,14 @@
 
       <section class="recipe-category" id="lunches">
         <h2>Обіди й вечері</h2>
+
         <div class="recipe-grid">
           <article class="recipe-card">
             <img class="recipe-image" src="img/mcnchesse.png" alt="Макарони з сиром">
             <div class="recipe-content">
               <h3>Макарони з сиром</h3>
               <p class="recipe-info"><span>20 хв</span><span>Легко</span></p>
-              <button class="button toggle-steps">Детальніше</button>
+              <button class="button toggle-steps" type="button">Детальніше</button>
               <div class="recipe-details hidden">
                 <h4>Інгредієнти</h4>
                 <ul>
@@ -121,7 +204,7 @@
             <div class="recipe-content">
               <h3>Гречка з яйцем</h3>
               <p class="recipe-info"><span>25 хв</span><span>Легко</span></p>
-              <button class="button toggle-steps">Детальніше</button>
+              <button class="button toggle-steps" type="button">Детальніше</button>
               <div class="recipe-details hidden">
                 <h4>Інгредієнти</h4>
                 <ul>
@@ -144,7 +227,7 @@
             <div class="recipe-content">
               <h3>Картопля з цибулею та яйцем</h3>
               <p class="recipe-info"><span>30 хв</span><span>Середньо</span></p>
-              <button class="button toggle-steps">Детальніше</button>
+              <button class="button toggle-steps" type="button">Детальніше</button>
               <div class="recipe-details hidden">
                 <h4>Інгредієнти</h4>
                 <ul>
@@ -167,7 +250,7 @@
             <div class="recipe-content">
               <h3>Рис з овочами</h3>
               <p class="recipe-info"><span>25 хв</span><span>Легко</span></p>
-              <button class="button toggle-steps">Детальніше</button>
+              <button class="button toggle-steps" type="button">Детальніше</button>
               <div class="recipe-details hidden">
                 <h4>Інгредієнти</h4>
                 <ul>
@@ -188,6 +271,64 @@
       </section>
     </section>
 
+    <section class="feedback-section" id="contact">
+      <h2>Зворотний зв’язок</h2>
+
+      <form id="feedback-form" novalidate>
+        <label for="feedback-name">Ім’я</label>
+        <input
+          id="feedback-name"
+          name="name"
+          type="text"
+          required
+          minlength="2"
+          placeholder="Введіть ім’я"
+        >
+
+        <label for="feedback-email">Електронна пошта</label>
+        <input
+          id="feedback-email"
+          name="email"
+          type="email"
+          required
+          placeholder="name@example.com"
+        >
+
+        <label for="feedback-subject">Тема повідомлення</label>
+        <select id="feedback-subject" name="subject" required>
+          <option value="">Оберіть тему</option>
+          <option value="Запитання">Запитання</option>
+          <option value="Відгук">Відгук</option>
+          <option value="Інше">Інше</option>
+        </select>
+
+        <label for="feedback-message">Повідомлення</label>
+        <textarea
+          id="feedback-message"
+          name="message"
+          required
+          minlength="10"
+          placeholder="Введіть повідомлення"
+        ></textarea>
+
+        <label class="feedback-confirmation" for="feedback-confirmation">
+          <input
+            id="feedback-confirmation"
+            name="confirmation"
+            type="checkbox"
+            required
+          >
+          Підтверджую, що ознайомився/ознайомилася з умовами
+        </label>
+
+        <button class="button" type="submit">Надіслати</button>
+        <p id="feedback-status" aria-live="polite"></p>
+      </form>
+
+      <h3>Збережені повідомлення</h3>
+      <ul id="saved-messages" class="saved-messages"></ul>
+    </section>
+
     <aside class="about" id="about">
       <h2>Про сайт</h2>
       <p>Тут зібрані нескладні рецепти з доступних продуктів. Час приготування орієнтовний і може змінюватися. Натискайте кнопку «Детальніше», щоб відкрити інгредієнти!</p>
@@ -202,6 +343,7 @@
         <a href="#breakfasts">Сніданки</a>
         <a href="#lunches">Обіди й вечері</a>
         <a href="#about">Про сайт</a>
+        <a href="#contact">Зворотний зв’язок</a>
       </nav>
     </div>
   </footer>
