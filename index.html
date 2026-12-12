@@ -6,93 +6,15 @@
   <meta name="description" content="Прості та доступні рецепти для студентського життя">
   <title>Що приготувати студенту?</title>
   <link rel="stylesheet" href="style.css">
-
-  <style>
-    .feedback-section {
-      margin-block: 32px;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 20px;
-      background: var(--white);
-    }
-
-    .feedback-section h2 {
-      margin-top: 0;
-      color: var(--green);
-    }
-
-    #feedback-form label {
-      display: block;
-      margin: 14px 0 6px;
-      font-weight: 700;
-    }
-
-    #feedback-form input:not([type="checkbox"]),
-    #feedback-form select,
-    #feedback-form textarea {
-      width: 100%;
-      border: 1px solid var(--border);
-      border-radius: 7px;
-      padding: 11px;
-      background: var(--white);
-      color: var(--text);
-      font: inherit;
-    }
-
-    #feedback-form textarea {
-      min-height: 130px;
-      resize: vertical;
-    }
-
-    #feedback-form .feedback-confirmation {
-      display: flex;
-      align-items: flex-start;
-      gap: 8px;
-      font-weight: 400;
-    }
-
-    #feedback-form .feedback-confirmation input {
-      margin-top: 5px;
-    }
-
-    #feedback-status {
-      min-height: 1.5em;
-      color: var(--green);
-    }
-
-    .saved-messages {
-      padding-left: 20px;
-    }
-
-    .saved-message {
-      margin-block: 10px;
-      border: 1px solid var(--border);
-      border-radius: 7px;
-      padding: 12px;
-      overflow-wrap: anywhere;
-    }
-
-    .saved-message p {
-      margin: 4px 0;
-    }
-
-    body.dark-theme .feedback-section {
-      background: var(--white);
-      border-color: var(--border);
-    }
-  </style>
 </head>
-
 <body>
   <header class="site-header" id="home">
     <div class="header-inner">
-      <a class="logo" href="#home">Що приготувати студенту?</a>
-
+      <a class="logo" href="index.html">Що приготувати студенту?</a>
       <nav class="navigation" aria-label="Основна навігація">
-        <a href="#home">Головна</a>
-        <a href="#recipes">Рецепти</a>
-        <a href="#breakfasts">Сніданки</a>
-        <a href="#lunches">Обіди й вечері</a>
+        <a href="index.html">Головна</a>
+        <a href="recipes.html">Більше рецептів</a>
+        <a href="tips.html">Поради</a>
         <a href="#about">Про сайт</a>
         <a href="#contact">Зворотний зв’язок</a>
         <button id="theme-toggle" class="button" type="button">Темна тема</button>
@@ -104,7 +26,7 @@
     <section class="intro">
       <h1 class="animate-title">Прості страви для студентського життя</h1>
       <p>Доступні продукти, зрозумілі рецепти й мінімум часу на приготування.</p>
-      <a class="button intro-button" href="#recipes">Переглянути рецепти</a>
+      <a class="button intro-button" href="recipes.html">Переглянути нові рецепти</a>
     </section>
 
 	<section class="search-section" aria-label="Пошук рецептів">
@@ -339,15 +261,14 @@
     <div class="footer-inner">
       <p>Що приготувати студенту?</p>
       <nav aria-label="Посилання в підвалі">
-        <a href="#recipes">Рецепти</a>
-        <a href="#breakfasts">Сніданки</a>
-        <a href="#lunches">Обіди й вечері</a>
+        <a href="index.html">Головна</a>
+        <a href="recipes.html">Більше рецептів</a>
+        <a href="tips.html">Поради</a>
         <a href="#about">Про сайт</a>
         <a href="#contact">Зворотний зв’язок</a>
       </nav>
     </div>
   </footer>
-
   <script src="script.js"></script>
 </body>
 </html>
