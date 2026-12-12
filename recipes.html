@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Нові рецепти - Що приготувати студенту?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">Що приготувати студенту?</a>
+      <nav class="navigation" aria-label="Основна навігація">
+        <a href="index.html">Головна</a>
+        <a href="recipes.html">Більше рецептів</a>
+        <a href="tips.html">Поради</a>
+        <a href="index.html#about">Про сайт</a>
+        <a href="index.html#contact">Зворотний зв’язок</a>
+        <button id="theme-toggle" class="button" type="button">Темна тема</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <section class="intro">
+      <h1>Додаткові ідеї для меню</h1>
+      <p>Ще більше швидких страв, які не вимагають складних інгредієнтів.</p>
+    </section>
+
+    <section class="catalog">
+      <section class="recipe-category">
+        <h2>Швидкі сніданки</h2>
+        <div class="recipe-grid">
+          <article class="recipe-card">
+            <img class="recipe-image" src="img/pancakes.jpg" alt="Прості млинці">
+            <div class="recipe-content">
+              <h3>Прості млинці</h3>
+              <p class="recipe-info"><span>20 хв</span><span>Легко</span></p>
+              <button class="button toggle-steps" type="button">Детальніше</button>
+              <div class="recipe-details hidden">
+                <h4>Інгредієнти</h4>
+                <ul><li>Борошно - 1 склянка</li><li>Молоко - 1 склянка</li><li>Яйце - 1 шт.</li><li>Цукор - 1 ст.л.</li></ul>
+                <h4>Приготування</h4>
+                <ol><li>Змішайте всі інгредієнти до однорідності.</li><li>Смажте на розігрітій сковорідці з обох боків.</li></ol>
+              </div>
+            </div>
+          </article>
+
+          <article class="recipe-card">
+            <img class="recipe-image" src="img/omelet.jpg" alt="Омлет з овочами">
+            <div class="recipe-content">
+              <h3>Омлет з овочами</h3>
+              <p class="recipe-info"><span>12 хв</span><span>Легко</span></p>
+              <button class="button toggle-steps" type="button">Детальніше</button>
+              <div class="recipe-details hidden">
+                <h4>Інгредієнти</h4>
+                <ul><li>Яйця - 2 шт.</li><li>Заморожені овочі - 100 г</li><li>Сіль, перець</li></ul>
+                <h4>Приготування</h4>
+                <ol><li>Обсмажте овочі протягом 5 хвилин.</li><li>Залийте збитими яйцями і готуйте до готовності.</li></ol>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="recipe-category">
+        <h2>Ситні обіди та вечері</h2>
+        <div class="recipe-grid">
+          <article class="recipe-card">
+            <img class="recipe-image" src="img/pasta-garlic.jpg" alt="Паста з часником">
+            <div class="recipe-content">
+              <h3>Паста з часником та олією</h3>
+              <p class="recipe-info"><span>15 хв</span><span>Дуже легко</span></p>
+              <button class="button toggle-steps" type="button">Детальніше</button>
+              <div class="recipe-details hidden">
+                <h4>Інгредієнти</h4>
+                <ul><li>Спагеті - 150 г</li><li>Часник - 3 зубчики</li><li>Олія - 2 ст.л.</li><li>Сіль, перець</li></ul>
+                <h4>Приготування</h4>
+                <ol><li>Відваріть спагеті.</li><li>На сковороді розігрійте олію, обсмажте нарізаний часник.</li><li>Змішайте пасту з олією та часником.</li></ol>
+              </div>
+            </div>
+          </article>
+
+          <article class="recipe-card">
+            <img class="recipe-image" src="img/lentil-soup.jpg" alt="Сочевичний суп">
+            <div class="recipe-content">
+              <h3>Швидкий сочевичний суп</h3>
+              <p class="recipe-info"><span>30 хв</span><span>Середньо</span></p>
+              <button class="button toggle-steps" type="button">Детальніше</button>
+              <div class="recipe-details hidden">
+                <h4>Інгредієнти</h4>
+                <ul><li>Червона сочевиця - ½ склянки</li><li>Морква, цибуля - по 1 шт.</li><li>Вода - 1 л.</li></ul>
+                <h4>Приготування</h4>
+                <ol><li>Обсмажте нарізані овочі.</li><li>Додайте промиту сочевицю та воду.</li><li>Варіть 20 хвилин до м'якості сочевиці.</li></ol>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Що приготувати студенту?</p>
+      <nav aria-label="Посилання в підвалі">
+        <a href="index.html">Головна</a>
+        <a href="recipes.html">Більше рецептів</a>
+        <a href="tips.html">Поради</a>
+        <a href="index.html#about">Про сайт</a>
+        <a href="index.html#contact">Зворотний зв’язок</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
